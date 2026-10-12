@@ -53,11 +53,7 @@ local diagnostics_active = true
 
 vim.keymap.set('n', '<leader>td', function()
   diagnostics_active = not diagnostics_active
-  if diagnostics_active then
-    vim.diagnostic.show()
-    vim.notify('Diagnostics Enabled', "info")
-  else
-    vim.diagnostic.hide()
-    vim.notify('Diagnostics Disabled', "warn")
-  end
+  vim.diagnostic.enable(diagnostics_active) -- persists across buffer/mode changes
+  vim.notify(diagnostics_active and 'Diagnostics Enabled' or 'Diagnostics Disabled',
+    diagnostics_active and vim.log.levels.INFO or vim.log.levels.WARN)
 end, { desc = 'Toggle diagnostics' })
