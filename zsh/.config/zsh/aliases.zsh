@@ -53,6 +53,7 @@ alias ggr='git-graph'
 alias grep='rg'
 alias cd='z'
 alias lg='lazygit'
+alias budget='budget-tracker'
 
 # Misc
 alias zshreload='exec zsh' # This sources zshrc and creates new zsh instance
