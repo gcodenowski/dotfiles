@@ -77,7 +77,7 @@ ctrl + alt - s : yabai --start-service
 
 # ctrl + alt + cmd + shift handled by hyperkey
 
-ctrl + alt + cmd + shift - a : open -a "Affinity"
+ctrl + alt + cmd + shift - a : open -a "Ableton Live 12 Suite"
 ctrl + alt + cmd + shift - c : open -a "Calendar"
 ctrl + alt + cmd + shift - x : open -a "CrossOver"
 ctrl + alt + cmd + shift - d : open -a "Discord"
